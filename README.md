@@ -57,6 +57,7 @@ Public APIs for learning, prototypes and research. Public access does not imply 
 | [PokéAPI](https://pokeapi.co/docs/v2) | No key; fair-use policy | Pokémon reference data |
 | [TVmaze](https://www.tvmaze.com/api) | No key for public API | TV show metadata; attribution rules apply |
 | [Frankfurter](https://frankfurter.dev/) | See current public service terms | Reference exchange rates, not trading quotes |
+| [Melega Space Public Read API](https://melega.space/developers) | No key for documented public beta read endpoints | API catalogue and component status; attribution and reasonable non-commercial polling |
 
 ## Search locally
 Requires Python 3.9+; no dependencies.

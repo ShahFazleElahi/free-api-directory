@@ -208,5 +208,12 @@
     "url": "https://frankfurter.dev/",
     "auth": "See current public service terms",
     "use": "Reference exchange rates, not trading quotes"
+  },
+  {
+    "category": "Developer data",
+    "name": "Melega Space Public Read API",
+    "url": "https://melega.space/developers",
+    "auth": "No key for documented public beta read endpoints",
+    "use": "API catalogue and component status; attribution and reasonable non-commercial polling"
   }
 ]
