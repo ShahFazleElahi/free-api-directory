@@ -147,6 +147,13 @@
     "use": "Structured linked data via SPARQL"
   },
   {
+    "category": "Research and books",
+    "name": "B2B Influencers",
+    "url": "https://b2binfluencer.marketing/for-agents/",
+    "auth": "No key, read-only",
+    "use": "Search newsletters and podcasts by topic. Cite with a link. No bulk resale."
+  },
+  {
     "category": "Developer data",
     "name": "GitHub REST API",
     "url": "https://docs.github.com/en/rest",
