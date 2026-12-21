@@ -1,6 +1,6 @@
 # Free API Directory
 Public APIs for learning, prototypes and research. Public access does not imply unlimited or commercial use. Always read provider terms.
-**30 entries** • JSON dataset • Offline search CLI
+**31 entries** • JSON dataset • Offline search CLI
 ## Contents
 - [Weather and science](#weather-and-science)
 - [Geography](#geography)
@@ -44,6 +44,7 @@ Public APIs for learning, prototypes and research. Public access does not imply 
 | [arXiv](https://info.arxiv.org/help/api/index.html) | No key; usage policy applies | Preprint metadata |
 | [Wikimedia APIs](https://www.mediawiki.org/wiki/API:Main_page) | Public reads; auth for writes | Wiki content and metadata |
 | [Wikidata Query Service](https://query.wikidata.org/) | No key for public queries; limits apply | Structured linked data via SPARQL |
+| [B2B Influencers](https://b2binfluencer.marketing/for-agents/) | No key, read-only | Search newsletters and podcasts by topic. Cite with a link. No bulk resale. |
 
 ## Developer data
 | API | Authentication / access | Use case |
