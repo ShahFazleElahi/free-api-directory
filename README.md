@@ -1,6 +1,6 @@
 # Free API Directory
 Public APIs for learning, prototypes and research. Public access does not imply unlimited or commercial use. Always read provider terms.
-**30 entries** • JSON dataset • Offline search CLI
+**31 entries** • JSON dataset • Offline search CLI
 ## Contents
 - [Weather and science](#weather-and-science)
 - [Geography](#geography)
@@ -55,6 +55,7 @@ Public APIs for learning, prototypes and research. Public access does not imply 
 | [httpbin](https://httpbin.org/) | No key on public instance | Inspect HTTP request behavior |
 | [Open Food Facts](https://openfoodfacts.github.io/openfoodfacts-server/api/) | Public reads; identify client; quotas | Food product metadata; database license applies |
 | [PokéAPI](https://pokeapi.co/docs/v2) | No key; fair-use policy | Pokémon reference data |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | No key for read-only search; up to 50 results per response | Find Pokémon types and generation by name, with an optional type filter |
 | [TVmaze](https://www.tvmaze.com/api) | No key for public API | TV show metadata; attribution rules apply |
 | [Frankfurter](https://frankfurter.dev/) | See current public service terms | Reference exchange rates, not trading quotes |
 
