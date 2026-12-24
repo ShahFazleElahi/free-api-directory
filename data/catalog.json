@@ -197,6 +197,13 @@
   },
   {
     "category": "Developer data",
+    "name": "TypeMatchup",
+    "url": "https://www.typematchup.org/openapi.json",
+    "auth": "No key for read-only search; up to 50 results per response",
+    "use": "Find Pokémon types and generation by name, with an optional type filter"
+  },
+  {
+    "category": "Developer data",
     "name": "TVmaze",
     "url": "https://www.tvmaze.com/api",
     "auth": "No key for public API",
